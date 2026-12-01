@@ -3,153 +3,161 @@
   "name": "Mägo de Oz",
   "id": "5ZNxiPcbKgaNcBrERMpqeu",
   "query": "Mägo de Oz",
-  "listeners": "3.9M",
+  "listeners": "4M",
   "en_plantilla": true,
-  "valor": 3900000.0
+  "valor": 4000000.0
  },
  {
   "name": "Saurom",
   "id": "4B2Iosqk1yAbGbx08My1fM",
   "query": "Saurom",
-  "listeners": "273.7K",
+  "listeners": "290.1K",
   "en_plantilla": true,
-  "valor": 273700.0
+  "valor": 290100.0
  },
  {
   "name": "Celtian",
   "id": "0VpsiJTEi0fQsp0SEekO2K",
   "query": "Celtian",
-  "listeners": "129.4K",
+  "listeners": "147.6K",
   "en_plantilla": true,
-  "valor": 129400.0
+  "valor": 147600.0
  },
  {
   "name": "Salduie",
   "id": "5bdznkD4EBn0jQk2PYlmSM",
   "query": "Salduie",
-  "listeners": "123.7K",
+  "listeners": "119.8K",
   "en_plantilla": true,
-  "valor": 123700.0
- },
- {
-  "name": "Lèpoka",
-  "id": "1UM5OPJuE5dGDgyPSNSAqH",
-  "query": "Lèpoka",
-  "listeners": "101.9K",
-  "en_plantilla": true,
-  "valor": 101900.0
+  "valor": 119800.0
  },
  {
   "name": "Debler",
   "id": "0q62AwUaXIWWFrQEP7LzLF",
   "query": "Debler",
-  "listeners": "81.4K",
+  "listeners": "97.2K",
   "en_plantilla": true,
-  "valor": 81400.0
+  "valor": 97200.0
+ },
+ {
+  "name": "Lèpoka",
+  "id": "1UM5OPJuE5dGDgyPSNSAqH",
+  "query": "Lèpoka",
+  "listeners": "84.5K",
+  "en_plantilla": true,
+  "valor": 84500.0
  },
  {
   "name": "Dark Moor",
   "id": "0YWKRTzA4kBceGwjywtMkh",
   "query": "Dark Moor",
-  "listeners": "74K",
+  "listeners": "69K",
   "en_plantilla": true,
-  "valor": 74000.0
- },
- {
-  "name": "Ekyrian",
-  "id": "2dvmZsGsIxDiiZPrEfksbb",
-  "query": "Ekyrian",
-  "listeners": "43.1K",
-  "en_plantilla": true,
-  "valor": 43100.0
- },
- {
-  "name": "Dünedain",
-  "id": "02aqpDfp52Ww8mXwbw90uU",
-  "query": "Dünedain",
-  "listeners": "33.6K",
-  "en_plantilla": true,
-  "valor": 33600.0
- },
- {
-  "name": "XERIA",
-  "id": "0qqry49HR1XCCzn7NFHzMN",
-  "query": "Xeria",
-  "listeners": "27.1K",
-  "en_plantilla": true,
-  "valor": 27100.0
- },
- {
-  "name": "El Reno Renardo",
-  "id": "61sCtal02aLMyfxG9bA6yZ",
-  "query": "El Reno Renardo",
-  "listeners": "26.7K",
-  "en_plantilla": true,
-  "valor": 26700.0
+  "valor": 69000.0
  },
  {
   "name": "Debler Eternia",
   "id": "0jZBqCceX0I9JTo0ZQJfL3",
   "query": "Debler",
-  "listeners": "24.5K",
+  "listeners": "64.2K",
   "en_plantilla": true,
-  "valor": 24500.0
+  "valor": 64200.0
+ },
+ {
+  "name": "Ekyrian",
+  "id": "2dvmZsGsIxDiiZPrEfksbb",
+  "query": "Ekyrian",
+  "listeners": "44.9K",
+  "en_plantilla": true,
+  "valor": 44900.0
  },
  {
   "name": "Daeria",
   "id": "1Ohy5ahjQyXh0TTPH5WV3Y",
   "query": "Daeria",
-  "listeners": "24.4K",
+  "listeners": "37.3K",
   "en_plantilla": true,
-  "valor": 24400.0
- },
- {
-  "name": "Hadadanza",
-  "id": "5Ur0OkWBfFLPAw4HPl6jcK",
-  "query": "Hadadanza",
-  "listeners": "23.4K",
-  "en_plantilla": true,
-  "valor": 23400.0
- },
- {
-  "name": "Mägo de Oz",
-  "id": "7z42Rmc2Z2EMufIhkogIL4",
-  "query": "Mägo de Oz",
-  "listeners": "17.1K",
-  "en_plantilla": true,
-  "valor": 17100.0
+  "valor": 37300.0
  },
  {
   "name": "Kaelis Ryven",
   "id": "4te4vjM8OTB6n3u15QvtdD",
   "query": "Kaelis",
-  "listeners": "12.7K",
+  "listeners": "34K",
   "en_plantilla": true,
-  "valor": 12700.0
+  "valor": 34000.0
  },
  {
-  "name": "Lándevir",
-  "id": "2f5bOwDkeAjsSE91O0tdqb",
-  "query": "Lándevir",
-  "listeners": "12.4K",
+  "name": "Dünedain",
+  "id": "02aqpDfp52Ww8mXwbw90uU",
+  "query": "Dünedain",
+  "listeners": "32.7K",
   "en_plantilla": true,
-  "valor": 12400.0
+  "valor": 32700.000000000004
  },
  {
-  "name": "Kinnia",
-  "id": "59mwPsBFIga7DewC7YhUIT",
-  "query": "Kinnia",
-  "listeners": "9.3K",
+  "name": "Hadadanza",
+  "id": "5Ur0OkWBfFLPAw4HPl6jcK",
+  "query": "Hadadanza",
+  "listeners": "31.1K",
   "en_plantilla": true,
-  "valor": 9300.0
+  "valor": 31100.0
+ },
+ {
+  "name": "El Reno Renardo",
+  "id": "61sCtal02aLMyfxG9bA6yZ",
+  "query": "El Reno Renardo",
+  "listeners": "24.9K",
+  "en_plantilla": true,
+  "valor": 24900.0
+ },
+ {
+  "name": "XERIA",
+  "id": "0qqry49HR1XCCzn7NFHzMN",
+  "query": "Xeria",
+  "listeners": "24.3K",
+  "en_plantilla": true,
+  "valor": 24300.0
+ },
+ {
+  "name": "Mägo de Oz",
+  "id": "7z42Rmc2Z2EMufIhkogIL4",
+  "query": "Mägo de Oz",
+  "listeners": "16.8K",
+  "en_plantilla": true,
+  "valor": 16800.0
  },
  {
   "name": "Argion",
   "id": "1K426ILjunbQImRUwpIDHl",
   "query": "Argion",
-  "listeners": "7.8K",
+  "listeners": "15.9K",
   "en_plantilla": true,
-  "valor": 7800.0
+  "valor": 15900.0
+ },
+ {
+  "name": "Lándevir",
+  "id": "2f5bOwDkeAjsSE91O0tdqb",
+  "query": "Lándevir",
+  "listeners": "10.8K",
+  "en_plantilla": true,
+  "valor": 10800.0
+ },
+ {
+  "name": "Kinnia",
+  "id": "59mwPsBFIga7DewC7YhUIT",
+  "query": "Kinnia",
+  "listeners": "8.7K",
+  "en_plantilla": true,
+  "valor": 8700.0
+ },
+ {
+  "name": "Reino de Hades",
+  "id": "2cPuCPULrrKqi5guQ0Que7",
+  "query": "Reino de Hades",
+  "listeners": "6.7K",
+  "en_plantilla": true,
+  "valor": 6700.0
  },
  {
   "name": "Finnway",
@@ -160,36 +168,12 @@
   "valor": 6400.0
  },
  {
-  "name": "Kaelis",
-  "id": "1V3tP0o83PhkIPULDneomx",
-  "query": "Kaelis",
-  "listeners": "4.8K",
-  "en_plantilla": true,
-  "valor": 4800.0
- },
- {
   "name": "Xeria",
   "id": "5hTV8XezsBODo80XjKudQx",
   "query": "Xeria",
   "listeners": "4.2K",
   "en_plantilla": true,
   "valor": 4200.0
- },
- {
-  "name": "Reino de Hades",
-  "id": "2cPuCPULrrKqi5guQ0Que7",
-  "query": "Reino de Hades",
-  "listeners": "4K",
-  "en_plantilla": true,
-  "valor": 4000.0
- },
- {
-  "name": "Saurom Lamderth",
-  "id": "0QeuYmqR1qDth2tUqBwPBO",
-  "query": "Saurom",
-  "listeners": "3.8K",
-  "en_plantilla": true,
-  "valor": 3800.0
  },
  {
   "name": "The Triskells",
@@ -200,28 +184,36 @@
   "valor": 3500.0
  },
  {
+  "name": "Nidhogg",
+  "id": "2A9xA1iTWY1c8nw6pWXi8h",
+  "query": "Nidhögg",
+  "listeners": "3.5K",
+  "en_plantilla": false,
+  "valor": 3500.0
+ },
+ {
+  "name": "Saurom Lamderth",
+  "id": "0QeuYmqR1qDth2tUqBwPBO",
+  "query": "Saurom",
+  "listeners": "3.5K",
+  "en_plantilla": true,
+  "valor": 3500.0
+ },
+ {
   "name": "Celtibeerian",
   "id": "6DdV1uJJ5JHD22ad5MyFwk",
   "query": "Celtibeerian",
-  "listeners": "2.7K",
+  "listeners": "2.8K",
   "en_plantilla": true,
-  "valor": 2700.0
+  "valor": 2800.0
  },
  {
   "name": "Sovengar",
   "id": "4oNNjwTRGvOmrGCkS9N94L",
   "query": "Sovengar",
-  "listeners": "2.7K",
+  "listeners": "2.3K",
   "en_plantilla": true,
-  "valor": 2700.0
- },
- {
-  "name": "Kaelis Ray",
-  "id": "3c0WAUTH8gRQPQ1oExkG4d",
-  "query": "Kaelis",
-  "listeners": "2.4K",
-  "en_plantilla": true,
-  "valor": 2400.0
+  "valor": 2300.0
  },
  {
   "name": "Khëlleden",
@@ -232,6 +224,14 @@
   "valor": 1400.0
  },
  {
+  "name": "Kaelis",
+  "id": "1V3tP0o83PhkIPULDneomx",
+  "query": "Kaelis",
+  "listeners": "1.3K",
+  "en_plantilla": true,
+  "valor": 1300.0
+ },
+ {
   "name": "Triskel",
   "id": "6JBTLlRtcch06CANcHJkbm",
   "query": "Triskel",
@@ -240,144 +240,152 @@
   "valor": 1300.0
  },
  {
-  "name": "Nidhogg",
-  "id": "2A9xA1iTWY1c8nw6pWXi8h",
-  "query": "Nidhögg",
-  "listeners": "889",
-  "en_plantilla": false,
-  "valor": 889.0
- },
- {
-  "name": "Stigia",
-  "id": "30QmJv7bbBV9RR1Z5HAfxO",
-  "query": "Stigia",
-  "listeners": "559",
+  "name": "Kaelis",
+  "id": "4lG1FcmJDEaYRrzTTUBflB",
+  "query": "Kaelis",
+  "listeners": "604",
   "en_plantilla": true,
-  "valor": 559.0
- },
- {
-  "name": "Aljamia",
-  "id": "09yUkwLM23RYSrORI9xp00",
-  "query": "Aljamia",
-  "listeners": "278",
-  "en_plantilla": true,
-  "valor": 278.0
+  "valor": 604.0
  },
  {
   "name": "Nidhögg",
   "id": "2q3EeCYfMLPGOz8WDS9dlk",
   "query": "Nidhögg",
-  "listeners": "268",
+  "listeners": "274",
   "en_plantilla": true,
-  "valor": 268.0
- },
- {
-  "name": "Leyendärian",
-  "id": "7pz5YwBD7VLi8WOUEl8OQl",
-  "query": "Leyendärian",
-  "listeners": "266",
-  "en_plantilla": true,
-  "valor": 266.0
+  "valor": 274.0
  },
  {
   "name": "Lépoka",
   "id": "2BH6jxo8es0hYXavJzakON",
   "query": "Lèpoka",
-  "listeners": "201",
+  "listeners": "264",
   "en_plantilla": false,
-  "valor": 201.0
- },
- {
-  "name": "Salduie",
-  "id": "719hjwd3ilXZD7dIVNgIC4",
-  "query": "Salduie",
-  "listeners": "192",
-  "en_plantilla": true,
-  "valor": 192.0
+  "valor": 264.0
  },
  {
   "name": "Débler",
   "id": "13FYCLYykfW3bcxNGxqJ2A",
   "query": "Debler",
-  "listeners": "184",
+  "listeners": "235",
   "en_plantilla": false,
-  "valor": 184.0
+  "valor": 235.0
  },
  {
-  "name": "Trovadorum",
-  "id": "3SgqFadsQhm2y8s5Qmfswb",
-  "query": "Trovadorum",
-  "listeners": "102",
+  "name": "Salduie",
+  "id": "719hjwd3ilXZD7dIVNgIC4",
+  "query": "Salduie",
+  "listeners": "230",
   "en_plantilla": true,
-  "valor": 102.0
+  "valor": 230.0
+ },
+ {
+  "name": "Aljamia",
+  "id": "09yUkwLM23RYSrORI9xp00",
+  "query": "Aljamia",
+  "listeners": "226",
+  "en_plantilla": true,
+  "valor": 226.0
+ },
+ {
+  "name": "Stigia",
+  "id": "30QmJv7bbBV9RR1Z5HAfxO",
+  "query": "Stigia",
+  "listeners": "186",
+  "en_plantilla": true,
+  "valor": 186.0
+ },
+ {
+  "name": "Leyendärian",
+  "id": "7pz5YwBD7VLi8WOUEl8OQl",
+  "query": "Leyendärian",
+  "listeners": "169",
+  "en_plantilla": true,
+  "valor": 169.0
  },
  {
   "name": "Celtian",
   "id": "6HS21dOm2kOmQ6sAyaeLMI",
   "query": "Celtian",
-  "listeners": "101",
+  "listeners": "120",
   "en_plantilla": true,
-  "valor": 101.0
+  "valor": 120.0
  },
  {
-  "name": "Axivil Aljamía",
-  "id": "3YT2N7pacwJxHFncBAwyhr",
-  "query": "Aljamia",
-  "listeners": "72",
-  "en_plantilla": false,
-  "valor": 72.0
+  "name": "Trovadorum",
+  "id": "3SgqFadsQhm2y8s5Qmfswb",
+  "query": "Trovadorum",
+  "listeners": "82",
+  "en_plantilla": true,
+  "valor": 82.0
  },
  {
   "name": "Astter",
   "id": "2Ch4GYMv1onUucKUYI8xOC",
   "query": "Astter",
-  "listeners": "51",
+  "listeners": "60",
   "en_plantilla": true,
-  "valor": 51.0
+  "valor": 60.0
  },
  {
-  "name": "Aljamía",
-  "id": "3OIvHz6emReyJzWNP8D9h9",
+  "name": "Axivil Aljamía",
+  "id": "3YT2N7pacwJxHFncBAwyhr",
   "query": "Aljamia",
-  "listeners": "43",
+  "listeners": "49",
   "en_plantilla": false,
-  "valor": 43.0
+  "valor": 49.0
  },
  {
   "name": "Legacy of the Seas",
   "id": "0VfU5iDeWVTKfvhyos3Sih",
   "query": "Legacy of the Seas",
-  "listeners": "38",
+  "listeners": "39",
   "en_plantilla": true,
+  "valor": 39.0
+ },
+ {
+  "name": "Aljamía",
+  "id": "3OIvHz6emReyJzWNP8D9h9",
+  "query": "Aljamia",
+  "listeners": "38",
+  "en_plantilla": false,
   "valor": 38.0
  },
  {
   "name": "Xeria.0",
   "id": "3CXEM9Po7af2LQXXumA8qW",
   "query": "Xeria",
-  "listeners": "21",
+  "listeners": "18",
   "en_plantilla": true,
-  "valor": 21.0
+  "valor": 18.0
  },
  {
   "name": "Nidhogg",
   "id": "4bkO4QWnpMCKGdfevM6n64",
   "query": "Nidhögg",
-  "listeners": "10",
+  "listeners": "8",
   "en_plantilla": false,
-  "valor": 10.0
+  "valor": 8.0
  },
  {
-  "name": "Astter",
-  "id": "4uoBFol1zyuf65AwvTZQSA",
-  "query": "Astter",
-  "listeners": "1",
-  "en_plantilla": true,
-  "valor": 1.0
+  "name": "Finn_way",
+  "id": "2EOccqroAn0y29iEszz0gw",
+  "query": "Finnway",
+  "listeners": "3",
+  "en_plantilla": false,
+  "valor": 3.0
  },
  {
   "name": "Bianka - Astter",
   "id": "6JROkwG4MzPKiisJkqxWDy",
+  "query": "Astter",
+  "listeners": "0",
+  "en_plantilla": true,
+  "valor": 0.0
+ },
+ {
+  "name": "Astter",
+  "id": "4uoBFol1zyuf65AwvTZQSA",
   "query": "Astter",
   "listeners": "0",
   "en_plantilla": true,
@@ -456,11 +464,11 @@
   "valor": 0.0
  },
  {
-  "name": "Finn_way",
-  "id": "2EOccqroAn0y29iEszz0gw",
-  "query": "Finnway",
+  "name": "Khëlleden",
+  "id": "4rusKjcaIbLsZeHwHnfZ3f",
+  "query": "Khëlleden",
   "listeners": "0",
-  "en_plantilla": false,
+  "en_plantilla": true,
   "valor": 0.0
  },
  {
@@ -520,8 +528,8 @@
   "valor": 0.0
  },
  {
-  "name": "Triskelia",
-  "id": "0DCOpk0cDLB8NOjsLMfS8t",
+  "name": "Triskel Bassto",
+  "id": "0GjTyFWSgcSPJW3ijuli75",
   "query": "Triskel",
   "listeners": "0",
   "en_plantilla": true,

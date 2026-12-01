@@ -20,7 +20,7 @@ OUTDIR = Path('/home/roa/github/folk-metal-magazine') / 'media'
 LLM_URL = 'http://localhost:8888/v1/chat/completions'
 LLM_MODEL = 'Qwen3.8-27B-UD-Q4_K_XL.gguf'
 OR_URL = 'https://openrouter.ai/api/v1/chat/completions'
-OR_MODELS = ['meta-llama/llama-3.3-70b-instruct', 'amazon/nova-lite-v1']
+OR_MODELS = ['poolside/laguna-s-2.1', 'deepseek/deepseek-v4-flash']
 TIMEOUT = 90
 LOCAL_TIMEOUT = 25  # si el local tarda más, saltamos a OpenRouter
 
